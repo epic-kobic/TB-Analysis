@@ -11,7 +11,9 @@ This repository contains test beam data analysis software developed and maintain
 | [2503KEK](./2503KEK/) | KEK PF-AR TBL | March 2025 | jbok |
 | [2507CERN](./2507CERN/) | CERN PS T10 | July 2025 | jbae |
 | [2605KEK](./2605KEK/) | KEK PF-AR TBL | May 2026 | jbok |
-| [2608CERN](./2608KEK/) | CERM PS T09 | August 2026 | jryu,bgseo |
+| [2608CERN](./2608CERN/) | CERN PS T09 | August 2026 | jryu, bgseo |
+
+The August 2026 [BICDAQ analysis](./2608CERN/BICDAQ/) covers Bulk and SFIL calorimeter calibration, energy reconstruction, and beam-detector QA.
 
 ## Repository Structure
 
